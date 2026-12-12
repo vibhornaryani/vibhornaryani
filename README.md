@@ -64,6 +64,7 @@ Three signals feeding one outbound motion for US and Canada customs brokers and 
 - Function-gated people finder (rejects senior people outside customs and operations) and size-based contact rules.
 
 Write-up: [gtm-signal-outbound-playbook](https://github.com/vibhornaryani/gtm-signal-outbound-playbook)
+Runnable template: [hiring-signal-monitor](https://github.com/vibhornaryani/hiring-signal-monitor), an n8n version of Signal 1 (test run: 20 live postings in, 15 kept at 10 companies, filtered on job location, not HQ).
 
 ### 📰 GTM Daily: AI job-curation pipeline (paid client, live at [gtmdaily.com](https://gtmdaily.com))
 > **Stack:** n8n · Apify · Supabase · Slack · LLM scoring
@@ -91,8 +92,11 @@ Built and run end to end with Claude Code: lead tools that give a prospect a per
 |---|---|---|
 | [cleaning-rebid-radar](https://github.com/vibhornaryani/cleaning-rebid-radar) | Commercial cleaning companies | Weekly list of federal janitorial contracts in your state that end in 90 to 365 days, with the current cleaner named (Florida test: 74 contracts, $79.5M) |
 | [cleaning-quote-responder](https://github.com/vibhornaryani/cleaning-quote-responder) | Cleaning companies | Quote form to a priced reply in under a minute (prices from the owner's rate card), lead alert to the owner |
+| [sign-shop-opening-radar](https://github.com/vibhornaryani/sign-shop-opening-radar) | Sign shops | Weekly list of businesses about to open in your cities, read from local news (Tampa Bay test: 9 openings kept out of 13 articles) |
 | [sign-shop-quote-desk](https://github.com/vibhornaryani/sign-shop-quote-desk) | Sign shops | Storefront sign request to a spec and price range, saved as a draft for the owner to approve |
+| [gym-trial-follow-up](https://github.com/vibhornaryani/gym-trial-follow-up) | Gyms and studios | Answers a free-trial request in under a minute, alerts the front desk to call, one nudge next day only if not booked |
 | [gym-member-winback](https://github.com/vibhornaryani/gym-member-winback) | Gyms and studios | Finds members who stopped coming and sends a short personal note before they cancel |
+| [local-review-requests](https://github.com/vibhornaryani/local-review-requests) | Any local business | One-tap rating email after each job: 4-5 go to Google, 1-3 go to a private form and the owner gets an alert |
 
 ---
 
