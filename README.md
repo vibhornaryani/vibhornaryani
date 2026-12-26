@@ -19,7 +19,7 @@
 1. Pick the signal       a dated event that creates a need (a job post, a new leader, a site visit)
 2. Pull the accounts     every company showing it, from the source, not a stale list
 3. Pick the person       the one who owns the problem, not the most senior title
-4. Prove the email       verified work email, waterfall, bounce under 1%
+4. Prove the email       verified work email, waterfall, every bounce checked
 5. Write from facts      copy that uses only what the data says, nothing invented
 6. Route and learn       send, tag every reply, feed the winners back into targeting
 ```
@@ -42,7 +42,9 @@
 | What | Result |
 |---|---|
 | Own outbound machine (19 n8n workflows, 180+ nodes) | 9,432 emails to 4,293 leads, **1.9% reply, 30.5% of replies positive, 0.4% bounce** |
-| Connector lanes, first 2 weeks | 2,352 emails, **72.7% of replies positive** (one lane: 89 emailed, 20 replies, 19 positive) |
+| Every PlusVibe campaign, 21 Nov to 21 Dec 2026 | 2,527 emails to 1,373 people, **5.1% reply (70 replies), 42 positive**, 1.7% bounce |
+| Best six campaigns, 5 Nov to 21 Dec 2026 | 312 companies emailed, **23.4% reply (73 replies), 59 positive** |
+| Top campaign: cleaning companies, Jacksonville | 89 emailed, **32.6% reply (29 replies), 26 positive** |
 | Clay model migration (contract) | **1,700+ AI steps across 482 tables in 6 days** |
 | n8n error-logging audit (contract) | **105 workflows audited, 42 fixed** |
 | AI job-curation pipeline (paid client) | New prompt shadow-tested on 256 jobs: **19 of 33 good jobs accepted vs 2 of 33 before, 0 of 40 junk** |
