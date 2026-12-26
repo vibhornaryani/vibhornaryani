@@ -50,6 +50,19 @@
 | AI job-curation pipeline (paid client) | New prompt shadow-tested on 256 jobs: **19 of 33 good jobs accepted vs 2 of 33 before, 0 of 40 junk** |
 | Signal audit for a SaaS client | Found why **13 of 18** target jobs never reached Clay, plus **45 US jobs** lost to a headquarters filter |
 
+<details open>
+<summary><b>PlusVibe dashboard screenshots (21 Dec 2026)</b></summary>
+
+**Every campaign, last month**
+
+![PlusVibe stats for every campaign, last month: 2,527 emails sent, 1,373 leads contacted, 5.1% reply rate, 42 positive replies, 1.7% bounce](assets/plusvibe-all-campaigns-2026-12-21.png)
+
+**Top campaign: cleaning companies, Jacksonville, all time**
+
+![PlusVibe stats for the Jacksonville cleaning campaign: 89 leads contacted, 32.6% reply rate, 26 positive replies](assets/plusvibe-jacksonville-2026-12-21.png)
+
+</details>
+
 ---
 
 ## Selected work
